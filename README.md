@@ -1,4 +1,4 @@
-# Delivery Management System - Salesforce Automation
+# ShipSense - Salesforce Automation
 
 A Salesforce-based delivery management solution that automates the detection of potentially fraudulent or problematic deliveries using location validation and risk scoring.
 
